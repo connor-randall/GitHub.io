@@ -1,4 +1,5 @@
 User-agent: *
 Disallow: /shortgrass72/
+Disallow: /cdn-cgi/
 
 Sitemap: https://www.conradrandy.com/sitemap.xml
