@@ -45,8 +45,9 @@ small{font-size:.875rem;color:#525e56}
 #how input{position:absolute;width:1px;height:1px;clip-path:inset(50%);padding:0}
 .intro{align-self:end;scroll-margin-top:3rem}
 .intro p{font:1.1rem/1.48 Georgia,serif}
-.app-preview{float:right;width:min(28%,112px);margin:1.2rem 0 .5rem 1.25rem;color:#edbd98;font-size:.875rem;text-align:center;text-underline-offset:3px}
-.app-preview img{display:block;width:100%;height:auto;margin-bottom:.4rem}
+.app-preview{display:flex;gap:1.5rem;margin-top:1.25rem}
+.app-preview a{color:#edbd98;font-size:.875rem;text-align:center;text-underline-offset:3px}
+.app-preview img{display:block;width:min(21vw,80px);height:auto;margin:0 auto .4rem}
 .demo{align-self:start}
 .dial .connor{opacity:0;transform:translate(360px,360px);transition:transform .45s ease,opacity .25s}
 #how input:checked ~ .dial .connor{opacity:1}
