@@ -11,13 +11,13 @@ nav{gap:3vw;font-size:.98rem}
 .link:hover,nav a:hover{color:var(--clay)}
 .hero{display:grid;grid-template-columns:48% 52%;border-bottom:1px solid var(--line)}
 .copy{container-type:inline-size;align-self:center;padding:clamp(42px,4.3vw,90px) 4vw clamp(42px,4.3vw,90px) var(--pad)}
-.label{font:600 .875rem/1.5 "Helvetica Neue",Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em;color:var(--clay)}
+.label{text-wrap:balance;font:600 .875rem/1.5 "Helvetica Neue",Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em;color:var(--clay)}
 h1,h2{font:normal clamp(2.5rem,4.5vw,5rem)/1.02 "Times New Roman",serif;letter-spacing:-.055em;margin:0;text-wrap:balance}
 h1{font-size:min(22cqi,8.1vw,9.225rem);line-height:.94;margin:.26em 0 .25em}
 h1 span,h1 em{display:block}
 em{color:var(--clay)}
 p{font-size:clamp(1.06rem,1.35vw,1.3rem);max-width:58ch;margin:1.1em 0 0}
-.copy p{max-width:40ch}
+.copy p{max-width:40ch;font-family:Georgia,serif}
 #join{scroll-margin:30vh;margin-top:clamp(30px,3vw,56px);max-width:510px}
 #join span{margin-left:12px;padding-left:12px;border-left:1px solid var(--line)}
 .signup{display:block;width:fit-content;padding:14px 22px;margin:14px 0 9px;background:var(--ink);color:white;font-weight:500}
@@ -32,22 +32,24 @@ small{font-size:.875rem;color:#525e56}
 #story .label{margin-bottom:1.25rem}
 .prototype{margin:0}
 .prototype img{display:block;width:100%;height:auto}
-.prototype figcaption{margin-top:1rem;line-height:1.5}
+.prototype figcaption{margin-top:1rem;color:#525e56;font-size:.95rem;line-height:1.5}
 .prototype strong{display:block;margin-bottom:.3rem}
-#story h2{max-width:19ch}
+#story h2{font-size:clamp(2rem,4.5vw,5rem)}
 #story p{font:normal clamp(1.23rem,1.65vw,1.65rem)/1.48 Georgia,serif;max-width:55ch}
 #story .signature{font-style:italic;color:var(--clay)}
-#how{background:var(--ink);color:var(--paper);grid-template-columns:1fr 1fr;gap:0 8vw;align-items:center;position:relative}
-#how .label{color:#edbd98;margin-bottom:20px}
+#how{background:var(--ink);color:var(--paper);grid-template-columns:1fr 1fr;gap:0 6vw;align-items:center;position:relative}
+#how .label,#how em{color:#edbd98}
+#how .label{margin-bottom:1rem}
 .dial{grid-row:1/3;width:100%;max-width:540px;justify-self:center}
 .dial .here,.dial .work{display:none}
 #connor-Here:checked ~ .dial .here,#connor-Work:checked ~ .dial .work{display:block}
 #how input{position:absolute;width:1px;height:1px;clip-path:inset(50%);padding:0}
 .intro{align-self:end;scroll-margin-top:3rem}
-.intro p{font:1.1rem/1.48 Georgia,serif}
-.app-preview{display:flex;gap:1.5rem;margin-top:1.25rem}
-.app-preview a{color:#edbd98;font-size:.875rem;text-align:center;text-underline-offset:3px}
-.app-preview img{display:block;width:min(21vw,80px);height:auto;margin:0 auto .4rem}
+.intro p,.demo p{font:clamp(1.06rem,1.4vw,1.25rem)/1.5 Georgia,serif}
+.app-preview{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:1.5rem 0;padding-block:1rem;border-block:1px solid #789086}
+.app-preview a{display:flex;align-items:center;gap:clamp(.5rem,1vw,1rem);font-size:.9375rem;color:#edbd98;text-underline-offset:4px}
+.app-preview img{width:40px;height:auto;flex:none}
+.demo p{margin:0;text-wrap:balance}
 .demo{align-self:start}
 .dial .connor{opacity:0;transform:translate(360px,360px);transition:transform .45s ease,opacity .25s}
 #how input:checked ~ .dial .connor{opacity:1}
@@ -63,7 +65,7 @@ small{font-size:.875rem;color:#525e56}
 #connor-Home:checked ~ .demo [for=connor-Home],
 #connor-Here:checked ~ .demo [for=connor-Here],
 #connor-Work:checked ~ .demo [for=connor-Work]{background:var(--paper);color:var(--ink)}
-.note{margin-top:1em;min-height:4.7em;font:1.1rem/1.55 Georgia,serif}
+.note{margin-top:1em;min-height:3.1em;font:1.1rem/1.55 Georgia,serif}
 .note span[id],#how input:checked ~ .demo .note span:first-child{display:none}
 #connor-Home:checked ~ .demo #note-Home,
 #connor-Here:checked ~ .demo #note-Here,
@@ -74,8 +76,9 @@ summary{cursor:pointer;display:flex;justify-content:space-between;align-items:ce
 summary::-webkit-details-marker{display:none}
 summary:after{content:"+";font-size:1.5rem;color:var(--clay)}
 details[open] summary:after{content:"−"}
-details p{margin:0 0 24px;font-size:1.04rem}
+details p{margin:0 0 24px;font:1.06rem/1.55 Georgia,serif}
 footer .logo{font-size:2rem}
+footer .logo img{width:40px;height:auto}
 @media(max-width:1100px){
 .copy{padding-inline:4vw}
 
@@ -88,7 +91,7 @@ header,footer{padding-block:16px}
 header .logo,footer .logo{font-size:clamp(1.24rem,4.4vw,1.9rem);gap:7px}
 .logo img{width:clamp(30px,7vw,40px)}
 .link{font-size:.9rem}
-@media(max-width:400px){header,footer{justify-content:center;gap:6px 16px}}
+@media(max-width:340px){header,footer{justify-content:center;gap:6px 16px}}
 .hero,#story,#how,#faq{grid-template-columns:1fr;gap:28px}
 .copy{display:contents}
 .hero{padding:36px var(--pad) 50px;gap:19px}
@@ -98,7 +101,7 @@ h1 span{display:inline}
 .prototype{grid-row:2;max-width:480px;justify-self:center}
 .copy p,#join{margin:0;max-width:none}
 .dial{grid-row:2;max-width:min(380px,45vh)}
-.demo p{margin-top:0}
+.app-preview{margin-bottom:0}
 #story,#how,#faq{padding-block:52px}
 }
 @media(max-width:380px){.link{font-size:.9rem}}
