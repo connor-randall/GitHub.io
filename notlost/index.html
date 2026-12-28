@@ -23,7 +23,7 @@
 </head>
 <body>
 <header><a class="logo" href="#"><img width="51" height="40" src="cottage.svg" alt=""/>NotLost</a>
-<nav><a href="#story">Why I made it</a><a href="#how">The app</a><a href="#faq">FAQ</a>
+<nav><a href="#story">Why I made it</a><a href="#app">The app</a><a href="#faq">FAQ</a>
 </nav><a class="link" href="#join">Join the waitlist</a>
 </header>
 <main>
@@ -51,8 +51,8 @@
 <h2>There’s <em>Home.</em> And then there’s <em>Here.</em></h2>
 <p>I called it <em>NotLost</em> because sometimes all I want to tell Mom is, “I’m good. I made it home.” She can see that at a glance, and I get to choose which places I share.</p>
 <p>There are six of us on her clock, and we don’t all mean the same thing when we say “home.” When I walk through my own front door, my name moves to <em>Home</em>. When I walk through hers, it moves to <em>Here</em>.</p>
-<p>I saved a couple of spots on Mom’s dial for family jokes. Downtown is <em>Up to No Good</em>, and we’ve got <em>Mortal Peril</em> just for laughs. You’ll be able to customize every label on your dial, so there’s room for your family’s inside jokes, too.</p>
-<p>I’d like to make a small batch for other families. I’m working toward a larger round screen and a companion app that puts each person in charge of their own places.</p>
+<p>I saved a couple of spots on Mom’s dial for family jokes. Downtown is <em>Up to No Good</em>, and we’ve got <em>Mortal Peril</em> just for laughs. I’m planning to add custom labels to the app so you can put your own family jokes on the dial.</p>
+<p>I’d like to make a small batch for other families. I’m working on a larger round screen, and I’ve built a working prototype of the iPhone app.</p>
 <p class="signature">— Connor</p>
 </div>
 </section>
@@ -64,12 +64,9 @@
       <image class="connor" href="connor.webp" x="-60" y="-20" width="120" height="40"/>
     </svg>
 <div class="intro">
-<div class="label">The companion app · In planning
-</div>
-<h2>What counts as home?</h2>
-<p>Connect the clock to Wi-Fi and invite your family. Each person will choose which places to share from their own phone.</p>
-<p>You’ll set a boundary around each place and choose its label. When you arrive, your name will move there automatically. You can change your choices or pause sharing anytime.</p>
-<p><strong>Try a custom dial.</strong> For this example, I swapped <em>Up to No Good</em> for <em>School</em>. Aubrie’s home and Maisy’s at school. Pick where I am to see my name move.</p>
+<div class="label">Try the clock</div>
+<h2>Where am I?</h2>
+<p>Aubrie’s home and Maisy’s at school. Pick a place below to see where my name lands on Mom’s clock.</p>
 </div>
 <div class="demo">
 <div class="choices"><label for="connor-Home">Home</label><label for="connor-Here">Here</label><label for="connor-Work">Work</label>
@@ -77,6 +74,19 @@
 <div class="note" aria-live="polite"><span>For me, Home is my place. Here is Mom’s.</span><span id="note-Home">I’m back at my place. My name settles under Home with Aubrie’s, and Mom can see I made it back.</span><span id="note-Here">I’m at my parents’ house. Mom’s clock says Here because I’m standing in the same kitchen as the clock I built her.</span><span id="note-Work">I’m at the IT service desk helping someone get their computer working. All Mom sees is Work.</span>
 </div>
 </div>
+</section>
+<section id="app">
+<div>
+<div class="label">iPhone companion app · Working prototype</div>
+<h2>What counts as <em>home?</em></h2>
+<p>On my phone, I put the cross over my house and choose <em>Home</em>. Then I move the slider to set how far from the house still counts as home.</p>
+<p>You can do the same for <em>Here</em> and <em>Work</em>. Outside your saved places, the clock shows <em>Traveling</em>.</p>
+<p>The app is designed to update the clock when you arrive or leave. I’m still testing those updates on everyday trips. You can also set your place by hand or pause sharing anytime.</p>
+</div>
+<figure class="prototype">
+<img src="add-a-place.png" width="506" height="900" loading="lazy" alt="Add a place on iPhone, with Home selected and a 150-meter circle around the cross on the map."/>
+<figcaption>iPhone prototype with a sample place.</figcaption>
+</figure>
 </section>
 <section id="faq">
 <h2>Questions</h2>
@@ -87,15 +97,19 @@
 </details>
 <details>
 <summary>What would I need at home?</summary>
-<p>The clock needs an outlet and Wi-Fi. Each person who wants their name on the dial needs a compatible phone and has to opt in to location sharing. I’ll confirm which phones are supported before taking orders.</p>
+<p>The clock needs an outlet and Wi-Fi. There’s no router setup. In the iPhone prototype, you scan a code to pair your phone with the clock and choose which places to share.</p>
 </details>
 <details>
 <summary>Can we both choose Home if we live apart?</summary>
-<p>Yes. On our family clock, Home already means a different place for each of us. In the planned app, you’ll be able to set that up yourself. You could share just Home and leave work, school and other stops off your list.</p>
+<p>Yes. On our family clock, Home already means a different place for each of us. Each of you picks your own Home on your iPhone. You can leave Work off your list.</p>
 </details>
 <details>
 <summary>What can my family see?</summary>
-<p>Anyone who can see the clock can read your name and place label. The dial shows no street addresses, live map or travel history. The working prototype uses location reports from our phones. My goal for the app is to match places on your phone and send just the label to the clock.</p>
+<p>Anyone who can see the clock can read your name and place label. The dial shows no street addresses, live map or travel history.</p>
+</details>
+<details>
+<summary>What does my iPhone send to the clock?</summary>
+<p>Your saved places and coordinates stay on your iPhone. The clock gets a label like <em>Home</em> or <em>Work</em>. Updates pass through a small online server and are encrypted between your phone and your clock.</p>
 </details>
 <details>
 <summary>How current is the display?</summary>
