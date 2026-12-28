@@ -19,7 +19,7 @@
 <meta name="twitter:image" content="https://www.conradrandy.com/notlost/notlost-prototype.jpg">
 <meta name="twitter:image:alt" content="The working NotLost Clock on my mom’s kitchen counter.">
 <link rel="icon" href="cottage.svg">
-<link rel="stylesheet" href="clock.css?v=app-tour">
+<link rel="stylesheet" href="clock.css?v=preview">
 </head>
 <body>
 <header><a class="logo" href="#"><img width="51" height="40" src="cottage.svg" alt=""/>NotLost</a>
@@ -82,11 +82,11 @@
 <p>Mom has the clock on her counter. I have the app in my pocket. I choose which places to share, and I can set my place by hand or pause sharing anytime.</p>
 </div>
 <figure>
-<a href="add-a-place.png?v=125"><img src="add-a-place.png?v=125" width="174" height="378" loading="lazy" alt="View the Add a place screen with Home selected and a 125-meter radius."/></a>
+<a aria-haspopup="dialog" href="add-a-place.png?v=125"><img src="add-a-place.png?v=125" width="174" height="378" loading="lazy" alt="View the Add a place screen with Home selected and a 125-meter radius."/></a>
 <figcaption><strong>Add a place</strong>I move the map under the cross, then use the slider to decide how far Home reaches.</figcaption>
 </figure>
 <figure>
-<a href="your-places.png?v=2"><img src="your-places.png?v=2" width="174" height="378" loading="lazy" alt="View the Your places screen with sharing paused and Home marked on the map."/></a>
+<a aria-haspopup="dialog" href="your-places.png?v=2"><img src="your-places.png?v=2" width="174" height="378" loading="lazy" alt="View the Your places screen with sharing paused and Home marked on the map."/></a>
 <figcaption><strong>Your places</strong>I can see my saved places and check that Mom’s clock got the message when I hit pause.</figcaption>
 </figure>
 </section>
@@ -126,5 +126,29 @@
 </main>
 <footer><a class="logo" href="#"><img width="40" height="32" src="cottage.svg" alt=""/>NotLost</a><a class="link" href="/">Back to ConradRandy</a>
 </footer>
+<dialog id="preview" aria-labelledby="preview-title">
+<form method="dialog">
+<strong id="preview-title"></strong>
+<button autofocus>Close ×</button>
+</form>
+<img alt=""/>
+</dialog>
+<script>
+const preview = document.querySelector('#preview');
+const photo = preview.querySelector('img');
+for (const link of document.querySelectorAll('#app figure a')) {
+  link.addEventListener('click', event => {
+    if (!preview.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    photo.src = link.href;
+    photo.alt = link.querySelector('img').alt;
+    preview.querySelector('strong').textContent = link.closest('figure').querySelector('strong').textContent;
+    preview.showModal();
+  });
+}
+preview.addEventListener('click', event => {
+  if (event.target === preview) preview.close();
+});
+</script>
 </body>
 </html>
