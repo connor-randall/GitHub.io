@@ -50,7 +50,7 @@ small{font-size:.875rem;color:#525e56}
 #app p,#app figcaption{font:clamp(1rem,1.3vw,1.2rem)/1.5 Georgia,serif}
 #app figure{margin:0;text-align:center}
 #app a{display:block;cursor:zoom-in;width:min(100%,174px);margin:auto}
-#app img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+#app img{display:block;width:100%;height:auto;outline:1px solid var(--line)}
 #app figcaption{max-width:30ch;margin:1.25rem auto 0;text-wrap:pretty}
 #app strong{display:block;margin-bottom:.5rem;font:normal clamp(1.5rem,2.4vw,2.25rem)/1.1 "Times New Roman",serif;letter-spacing:-.04em}
 .demo{align-self:start}
@@ -115,11 +115,23 @@ h1 span{display:inline}
 @media(max-width:380px){.link{font-size:.9rem}}
 @media(prefers-reduced-motion:reduce){.dial .connor{transition:none}}
 
+/* The original iPhone capture used the older cottage mark. */
+.with-cottage{position:relative}
+.with-cottage::after{content:"";position:absolute;left:5.7%;top:8.7%;width:10.45%;height:3.6%;background:var(--paper) url("cottage.svg?v=window") center/94% auto no-repeat;pointer-events:none}
 html:has(#preview[open]){overflow:hidden}
-#preview{padding:0;border:0;background:var(--paper);color:var(--ink);width:clamp(230px,calc((96vh - 50px)*.46),94vw);width:clamp(230px,calc((96dvh - 50px)*.46),94vw);max-width:94vw;max-height:96vh;max-height:96dvh}
-#preview::backdrop{background:rgb(12 32 25 / 84%)}
-#preview form{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding-left:1rem;border-bottom:1px solid var(--line)}
-#preview button{border:0;background:var(--ink);color:var(--paper);font:inherit;min-height:48px;padding:0 1rem;cursor:pointer}
-#preview button:hover{background:var(--clay)}
-#preview button:focus-visible{outline-offset:-4px}
-#preview img{display:block;width:100%;height:auto;max-height:calc(96vh - 50px);max-height:calc(96dvh - 50px);object-fit:contain}
+#preview{--screen:min(88vw,calc((92vh - 58px)*.46),480px);border:0;padding:0;background:transparent;color:var(--paper);width:max(14rem,var(--screen));overflow:visible}
+@supports(height:1dvh){#preview{--screen:min(88vw,calc((92dvh - 58px)*.46),480px)}}
+#preview::backdrop{background:rgb(9 29 23 / 94%);-webkit-backdrop-filter:blur(9px);backdrop-filter:blur(9px)}
+#preview form{display:flex;align-items:center;justify-content:space-between;margin-bottom:12px}
+#preview strong{font:italic 1.85rem/1 "Times New Roman",serif;letter-spacing:-.035em}
+#preview button{display:grid;place-items:center;width:44px;height:44px;border:1px solid #faf8f180;border-radius:50%;background:transparent;color:inherit;cursor:pointer}
+#preview button:hover{background:var(--paper);color:var(--ink)}
+.screen{width:var(--screen);max-width:100%;margin:auto;overflow:hidden;border-radius:12px}
+.screen img{display:block;width:100%;height:auto}
+@media(prefers-reduced-motion:no-preference){
+  #preview[open]{animation:reveal .28s cubic-bezier(.2,.75,.25,1)}
+  #preview[open]::backdrop{animation:dim .22s ease-out}
+  #preview button{transition:color .15s,background-color .15s}
+}
+@keyframes reveal{from{opacity:.65;transform:translateY(14px) scale(.94)}}
+@keyframes dim{from{background-color:rgb(9 29 23 / 72%)}}
