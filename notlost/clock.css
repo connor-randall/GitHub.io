@@ -10,11 +10,11 @@ nav{gap:3vw;font-size:.98rem}
 .link{font-weight:600}
 .link:hover,nav a:hover{color:var(--clay)}
 .hero{display:grid;grid-template-columns:48% 52%;border-bottom:1px solid var(--line)}
-.copy{align-self:center;padding:clamp(42px,4.3vw,90px) 4vw clamp(42px,4.3vw,90px) var(--pad)}
+.copy{container-type:inline-size;align-self:center;padding:clamp(42px,4.3vw,90px) 4vw clamp(42px,4.3vw,90px) var(--pad)}
 .label{font:600 .875rem/1.5 "Helvetica Neue",Arial,sans-serif;text-transform:uppercase;letter-spacing:.13em;color:var(--clay)}
 h1,h2{font:normal clamp(2.5rem,4.5vw,5rem)/1.02 "Times New Roman",serif;letter-spacing:-.055em;margin:0;text-wrap:balance}
-h1{font-size:clamp(5.58rem,8.1vw,9.225rem);line-height:.84;margin:.26em 0 .25em}
-h1 em{display:block}
+h1{font-size:min(22cqi,8.1vw,9.225rem);line-height:.94;margin:.26em 0 .25em}
+h1 span,h1 em{display:block}
 em{color:var(--clay)}
 p{font-size:clamp(1.06rem,1.35vw,1.3rem);max-width:58ch;margin:1.1em 0 0}
 .copy p{max-width:40ch}
@@ -89,7 +89,7 @@ header .logo,footer .logo{font-size:clamp(1.24rem,4.4vw,1.9rem);gap:7px}
 .copy{display:contents}
 .hero{padding:36px var(--pad) 50px;gap:19px}
 h1{font-size:clamp(2.97rem,11.34vw,5.94rem);margin:0 0 .1em;line-height:1}
-h1 em{display:inline}
+h1 span{display:inline}
 .hero figure{grid-row:3}
 .prototype{grid-row:2;max-width:480px;justify-self:center}
 .copy p,#join{margin:0;max-width:none}
