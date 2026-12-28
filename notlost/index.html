@@ -19,7 +19,7 @@
 <meta name="twitter:image" content="https://www.conradrandy.com/notlost/notlost-prototype.jpg">
 <meta name="twitter:image:alt" content="The working NotLost Clock on my mom’s kitchen counter.">
 <link rel="icon" href="cottage.svg">
-<link rel="stylesheet" href="clock.css?v=compact-2">
+<link rel="stylesheet" href="clock.css?v=app-tour">
 </head>
 <body>
 <header><a class="logo" href="#"><img width="51" height="40" src="cottage.svg" alt=""/>NotLost</a>
@@ -63,22 +63,32 @@
       <image class="work" href="dial-work.webp" width="720" height="720"/>
       <image class="connor" href="connor.webp" x="-60" y="-20" width="120" height="40"/>
     </svg>
-<div class="intro" id="app">
-<div class="label">iPhone app · Working prototype</div>
-<h2>What counts as <em>home?</em></h2>
-<p>On my iPhone, I pick a place on the map and adjust the circle around it. I can also set my place by hand or pause sharing anytime.</p>
-<div class="app-preview">
-<a href="add-a-place.png"><img src="add-a-place.png" width="40" height="87" loading="lazy" alt="Map, place labels and radius slider on iPhone."/>Add a place</a>
-<a href="your-places.png"><img src="your-places.png" width="40" height="87" loading="lazy" alt="The clock confirms sharing is paused above a map of the saved Home area."/>Your places</a>
-</div>
+<div class="intro">
+<div class="label">Try the clock</div>
+<h2>Where am I?</h2>
 </div>
 <div class="demo">
-<p>Try it on the clock. Pick a place for me.</p>
+<p>Pick a place and watch my name move on Mom’s clock.</p>
 <div class="choices"><label for="connor-Home">Home</label><label for="connor-Here">Here</label><label for="connor-Work">Work</label>
 </div>
 <div class="note" aria-live="polite"><span>Aubrie’s home and Maisy’s at school.</span><span id="note-Home">I’m home. My name moves next to Aubrie’s.</span><span id="note-Here">I’m at Mom’s house, right here in the kitchen with the clock.</span><span id="note-Work">I’m at the IT service desk. Mom sees Work.</span>
 </div>
 </div>
+</section>
+<section id="app" aria-labelledby="app-title">
+<div>
+<div class="label">iPhone app · Working prototype</div>
+<h2 id="app-title">My side of <em>the clock.</em></h2>
+<p>Mom has the clock on her counter. I have the app in my pocket. I choose which places to share, and I can set my place by hand or pause sharing anytime.</p>
+</div>
+<figure>
+<a href="add-a-place.png"><img src="add-a-place.png" width="174" height="378" loading="lazy" alt="View the Add a place screen with Home selected and a 150-meter radius."/></a>
+<figcaption><strong>Add a place</strong>I put the cross over my house and use the slider to include the driveway, too.</figcaption>
+</figure>
+<figure>
+<a href="your-places.png"><img src="your-places.png" width="174" height="378" loading="lazy" alt="View the Your places screen with sharing paused and Home marked on the map."/></a>
+<figcaption><strong>Your places</strong>I can see my saved places and check that Mom’s clock got the message when I hit pause.</figcaption>
+</figure>
 </section>
 <section id="faq">
 <h2>Questions</h2>
