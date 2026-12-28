@@ -27,18 +27,15 @@ small{font-size:.875rem;color:#525e56}
 .hero figure{margin:0;position:relative;min-height:min(49vw,810px);background:#e4d6c2}
 .hero figure img{position:absolute;width:100%;height:100%;object-fit:cover}
 .hero figcaption{position:absolute;bottom:0;right:0;padding:8px 16px;background:var(--paper);font:italic 1rem Georgia,serif}
-#story,#how,#app,#faq{display:grid;grid-template-columns:1fr 2.1fr;gap:5vw;padding:clamp(64px,8vw,140px) var(--pad)}
+#story,#how,#faq{display:grid;grid-template-columns:1fr 2.1fr;gap:5vw;padding:clamp(64px,8vw,140px) var(--pad)}
 #story{grid-template-columns:2fr 3fr;align-items:center}
-#app{grid-template-columns:3fr 2fr;align-items:center;border-bottom:1px solid var(--line)}
-#app figure{width:100%;max-width:340px;min-width:0;justify-self:center}
-#app img{border:1px solid var(--line)}
-#story .label,#app .label{margin-bottom:1.25rem}
+#story .label{margin-bottom:1.25rem}
 .prototype{margin:0}
 .prototype img{display:block;width:100%;height:auto}
 .prototype figcaption{margin-top:1rem;line-height:1.5}
 .prototype strong{display:block;margin-bottom:.3rem}
 #story h2{max-width:19ch}
-#story p,#app p{font:normal clamp(1.23rem,1.65vw,1.65rem)/1.48 Georgia,serif;max-width:55ch}
+#story p{font:normal clamp(1.23rem,1.65vw,1.65rem)/1.48 Georgia,serif;max-width:55ch}
 #story .signature{font-style:italic;color:var(--clay)}
 #how{background:var(--ink);color:var(--paper);grid-template-columns:1fr 1fr;gap:0 8vw;align-items:center;position:relative}
 #how .label{color:#edbd98;margin-bottom:20px}
@@ -46,14 +43,17 @@ small{font-size:.875rem;color:#525e56}
 .dial .here,.dial .work{display:none}
 #connor-Here:checked ~ .dial .here,#connor-Work:checked ~ .dial .work{display:block}
 #how input{position:absolute;width:1px;height:1px;clip-path:inset(50%);padding:0}
-.intro{align-self:end}
+.intro{align-self:end;scroll-margin-top:3rem}
+.intro p{font:1.1rem/1.48 Georgia,serif}
+.app-preview{float:right;width:min(28%,112px);margin:1.2rem 0 .5rem 1.25rem;color:#edbd98;font-size:.875rem;text-align:center;text-underline-offset:3px}
+.app-preview img{display:block;width:100%;height:auto;margin-bottom:.4rem}
 .demo{align-self:start}
 .dial .connor{opacity:0;transform:translate(360px,360px);transition:transform .45s ease,opacity .25s}
 #how input:checked ~ .dial .connor{opacity:1}
 #connor-Home:checked ~ .dial .connor{transform:translate(360px,247px)}
 #connor-Here:checked ~ .dial .connor{transform:translate(249px,338px)}
 #connor-Work:checked ~ .dial .connor{transform:translate(471px,338px)}
-.choices{display:flex;border-block:1px solid #93a997;margin-top:24px}
+.choices{display:flex;border-block:1px solid #93a997;margin-top:12px}
 .choices label{flex:1;padding:13px 0;text-align:center;cursor:pointer}
 .choices label:hover{text-decoration:underline}
 #connor-Home:focus-visible ~ .demo [for=connor-Home],
@@ -88,7 +88,7 @@ header .logo,footer .logo{font-size:clamp(1.24rem,4.4vw,1.9rem);gap:7px}
 .logo img{width:clamp(30px,7vw,40px)}
 .link{font-size:.9rem}
 @media(max-width:400px){header,footer{justify-content:center;gap:6px 16px}}
-.hero,#story,#how,#app,#faq{grid-template-columns:1fr;gap:28px}
+.hero,#story,#how,#faq{grid-template-columns:1fr;gap:28px}
 .copy{display:contents}
 .hero{padding:36px var(--pad) 50px;gap:19px}
 h1{font-size:clamp(2.97rem,11.34vw,5.94rem);margin:0 0 .1em;line-height:1}
@@ -97,8 +97,8 @@ h1 span{display:inline}
 .prototype{grid-row:2;max-width:480px;justify-self:center}
 .copy p,#join{margin:0;max-width:none}
 .dial{grid-row:2;max-width:min(380px,45vh)}
-.choices{margin-top:0}
-#story,#how,#app,#faq{padding-block:52px}
+.demo p{margin-top:0}
+#story,#how,#faq{padding-block:52px}
 }
 @media(max-width:380px){.link{font-size:.9rem}}
 @media(prefers-reduced-motion:reduce){.dial .connor{transition:none}}
