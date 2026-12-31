@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>NotLost privacy policy</title>
+<link rel="canonical" href="https://www.conradrandy.com/notlost/privacy/">
+<link rel="icon" href="https://www.conradrandy.com/notlost/cottage.svg?v=window">
+<link rel="stylesheet" href="https://www.conradrandy.com/notlost/clock.css?v=gallery">
+<style>
+main{max-width:46rem;margin:auto;padding:clamp(36px,6vw,80px) 24px}
+h1{font-size:clamp(2.4rem,7vw,4rem);line-height:1;margin:0 0 .5em}
+h2{font-size:clamp(1.6rem,4vw,2.2rem);letter-spacing:-.03em;margin:1.6em 0 0}
+main p,main li{font:1.1rem/1.6 Georgia,serif;max-width:none}
+main ul,main ol{padding-left:1.4em}
+main li{margin:.5em 0}
+main a{text-decoration:underline;text-underline-offset:3px}
+</style>
+</head>
+<body>
+<header><a class="logo" href="https://www.conradrandy.com/notlost/"><img width="51" height="40" src="https://www.conradrandy.com/notlost/cottage.svg?v=window" alt="">NotLost</a><a class="link" href="https://www.conradrandy.com/notlost/support/">Support</a></header>
+<main>
+<h1>NotLost privacy policy</h1>
+<p>Effective: December 30, 2026<br>Who we are: Connor Randall<br>Contact: <a href="mailto:conrad@conradrandy.com">conrad@conradrandy.com</a></p>
+<h2>The short version</h2>
+<p>NotLost shows a place name, such as Home, Work or Traveling, for each person on a family's clock. The family chooses the names. You choose whether your phone works out which one applies or you tap it yourself. An update says which of the clock's places you are at, or "paused", with the time and a counter. It is locked for your clock, and our server cannot read it. Your coordinates are never sent to the clock or to our server. Apple provides the maps and address search. The demo clocks we run for app reviewers are different: we can read what is sent to those. There are no ads, no analytics and no sale of data.</p>
+<h2>What stays on your phone</h2>
+<ul><li>The places you mark: map coordinates, size and label.</li>
+<li>Whether you are inside each place, while automatic updates are on.</li>
+<li>Whether you chose automatic updates or by hand.</li>
+<li>Recent activity: up to 60 entries saying when a place was noticed and what happened to the update. You can clear it in the app.</li>
+<li>Your pairing keys, the clock's name and list of places, your last label and any update still waiting to be sent. For admins, also the names of the people on the clock.</li></ul>
+<p>This is kept in the iPhone's Keychain, marked for this device only. An update waiting for a connection is also kept, locked, in a temporary file that iOS sends from.</p>
+<p>If you turn off automatic updates in the app, it discards any automatic update it has not sent yet. One already on its way may still reach the clock. If you take away location permission or Precise Location in iPhone Settings, the app discards unsent automatic updates as soon as it runs again. Until then, iPhone may still send one that was already waiting for a connection. Changing Always to While Using keeps updates already noticed. If our server or the clock says it does not know your phone, the app stops watching your places and sending, and deletes the list of people if you were an admin. It checks again when you open it, and carries on if the clock knows your phone after all. Your places stay on the phone until you delete them or leave the clock.</p>
+<p>The camera is used only to read a pairing code. The app does not save pictures. If you paste a code, the app reads what you paste.</p>
+<p>Maps and address search come from Apple, so Apple receives the areas you view, which can be the area around you, and the addresses you look up. <a href="https://www.apple.com/legal/privacy/">Apple's privacy policy</a> covers that.</p>
+<h2>What is sent, and why</h2>
+<p>If you choose automatic updates and allow location, the app sends an update when you arrive at or leave a place, and sometimes repeats the current one so the clock knows it is not old. By hand, it sends a place only when you tap one, and needs no location permission. Automatic updates need Always to work while the app is closed. With While Using, the app notices places only while it is open, though an update already noticed may be sent a little later. Nothing is sent about your place until you choose.</p>
+<p>Each update contains the ID of a place on the dial, or "paused", with the time and a counter. The clock and the phones match that ID to the place's name. When you join, and now and then, the phone also asks the clock for its name and its list of places. An admin's phone also asks who is on the clock, and keeps that list. If you are an admin, the names you type and the changes you make are sent too. When you invite someone, the clock's answer carries that person's new keys. All of it is encrypted on your phone (AES-256-GCM) and sent over HTTPS through our mailbox server, which runs on Cloudflare.</p>
+<p><strong>The mailbox server can see and store:</strong></p>
+<ul><li>a random ID for your clock and an ID for your phone's place on it. If we set up your clock for you, the phone's ID may be based on the name we were given</li>
+<li>a message counter and daily usage counts</li>
+<li>the newest locked update, until the clock confirms it</li>
+<li>the clock's newest locked receipt</li></ul>
+<p><strong>It cannot read</strong> the places, names, times or invite keys inside a family clock's locked messages.</p>
+<p><strong>It can also see, but our program does not save,</strong> internet addresses and when messages arrive. Its request logging is turned off. Cloudflare handles this traffic for us and may process it under <a href="https://www.cloudflare.com/privacypolicy/">its own policy</a>.</p>
+<p><strong>Keys.</strong> The clock, or we when we set a clock up for you, makes each person's first key. While joining, the phone replaces it with a new one, and the app says it is connected only after the clock has answered with the new key. Once the clock has replaced the first key, a copy of the code cannot read or send updates. Until that moment, anyone who has the code or invite could use it. The part of the code that opens your place in our mailbox does not change until an admin removes the person. It cannot unlock messages. The new key travels to the clock once, locked with the first key, so its secrecy depends on who holds the first key at that moment. If the clock made the first key, we never had it. If we set up your clock, we made the first key and our computer may keep a copy. That copy cannot open later updates by itself, but someone with both it and the locked message sent while joining could work out the new key. We do not record that message.</p>
+<p><strong>Demo clocks.</strong> We run demo clocks for app reviewers. We can read what is sent to those, including names. They keep names, dial labels, keys, counters and the time of last contact, but not places. While running, they check every hour and delete sessions unused for 7 days. Mailbox recovery copies are described below. They are not for families.</p>
+<p>We use this information only to deliver updates and prevent abuse. We do not use it for advertising or tracking, and we do not sell it.</p>
+<h2>Who can see your label</h2>
+<p>Anyone who can see the clock can see your name, label and how long ago it was updated. The clock's admins can add and remove people and change the names on the dial from their phones. The app does not show them where anyone is. The clock stores each person's name, pairing key and latest update. That storage is encrypted with a key inside the clock's chip. Unless the clock's menu has a PIN, anyone who can touch the clock can add or remove people. Treat a lost clock as you would a lost address book. Join only a clock whose owner you trust.</p>
+<h2>Companies that handle data for us</h2>
+<ul><li><strong>Cloudflare</strong> runs the mailbox. Its <a href="https://www.cloudflare.com/cloudflare-customer-dpa/">data processing terms</a> are public.</li>
+<li><strong>Invites.</strong> The clock makes new keys for the person invited and sends them, locked, through our mailbox to the admin's phone, which puts them in a link. Our server cannot read them. Whatever app the admin uses to send the link may. The first key is replaced when the new phone joins. The clock drops an unused invite after 24 hours, when it is on and knows the time.</li></ul>
+<p>We may also disclose information if the law requires it. We cannot provide the contents of updates we cannot read.</p>
+<h2>How long it is kept</h2>
+<ul><li><strong>Mailbox:</strong> a locked update is removed when the clock confirms it or a newer one replaces it. The latest receipt, IDs and counts stay until the person is removed on the clock. If a clock stops connecting, they stay until you ask us to delete them. Cloudflare's recovery history can hold older copies for up to 30 days.</li>
+<li><strong>Clock:</strong> a person's name and latest update stay until they are removed. The clock also keeps your Wi-Fi name and password. Factory reset in its menu erases all of this. Do that before giving it away. They are encrypted on the clock with a key inside its chip, but no device in someone else's hands is completely safe.</li>
+<li><strong>Phone:</strong> until you use Leave this clock or remove it. Deleting the app can leave this data in the iPhone's Keychain until the app is installed again and opened, which erases it before use. To erase it right away, use Leave this clock before deleting.</li>
+<li><strong>Email to support:</strong> 1 year, then deleted.</li></ul>
+<h2>Your choices</h2>
+<ul><li><strong>Pause:</strong> tap Pause sharing. Your phone stops at once. The clock shows "Not sharing" once it receives the pause. Until then it may show your last place. It marks a place "Last seen" about 12 hours after your phone noticed it or you tapped it.</li>
+<li><strong>Turn off automatic updates:</strong> use the switch on the Places tab.</li>
+<li><strong>Stop location use:</strong> iPhone Settings, NotLost, Location. You can still set your place by hand.</li>
+<li><strong>Delete places and activity:</strong> remove each place, and tap Clear under Recent activity on the Profile tab.</li>
+<li><strong>Leave:</strong> tap Leave this clock on the Profile tab. This erases your places, activity, keys and waiting updates from the phone, even with no connection. The app keeps only a note that iPhone's location question was already shown. It tries to tell the clock to stop showing you, and says so if it could not. Then ask an admin to remove you on the clock. That ends your phone's access and removes your information from the mailbox when the clock is online.</li>
+<li><strong>Ask us:</strong> email <a href="mailto:conrad@conradrandy.com">conrad@conradrandy.com</a> to ask for a copy or deletion, or to withdraw consent. We may need the clock's owner to help identify it. We will answer within 5 business days.</li></ul>
+<p>Depending on where you live, you may have more rights, including complaining to a privacy regulator.</p>
+<h2>Adults only</h2>
+<p>NotLost is for people 18 and older. Before joining a clock, the app asks you to confirm that you are at least 18. We do not verify your answer, and the app does not save it or send it to us. Please do not pair a phone used by someone under 18, or put their name on a clock. If you think someone under 18 is using NotLost, email us and we will help remove them and delete what our server holds.</p>
+<h2>Safety</h2>
+<p>NotLost is not an emergency, child-safety, medical or security device. Updates can be late, missing or wrong. Never rely on it to find someone or decide that they are safe. In an emergency, call your local emergency number.</p>
+<p>Do not use NotLost to monitor anyone without their knowledge and agreement.</p>
+<h2>Changes</h2>
+<p>We will post changes here and change the date above. If a change affects how we use your data, we will ask again where the law requires it.</p>
+</main>
+<footer><a class="logo" href="https://www.conradrandy.com/notlost/"><img width="40" height="32" src="https://www.conradrandy.com/notlost/cottage.svg?v=window" alt="">NotLost</a><a class="link" href="https://www.conradrandy.com/notlost/support/">Support</a></footer>
+</body>
+</html>
