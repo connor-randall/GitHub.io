@@ -19,7 +19,7 @@
 <meta name="twitter:image" content="https://www.conradrandy.com/notlost/notlost-prototype.jpg">
 <meta name="twitter:image:alt" content="The working NotLost Clock on my mom’s kitchen counter.">
 <link rel="icon" href="cottage.svg?v=window">
-<link rel="stylesheet" href="clock.css?v=3d">
+<link rel="stylesheet" href="clock.css?v=app">
 </head>
 <body>
 <header><a class="logo" href="#"><img width="51" height="40" src="cottage.svg?v=window" alt=""/>NotLost</a>
@@ -82,12 +82,12 @@
 <p>Mom has the clock on her counter. I have the app in my pocket. I choose which places to share, and I can set my place by hand or pause sharing anytime.</p>
 </div>
 <figure>
-<a aria-haspopup="dialog" href="add-a-place.png?v=125"><img src="add-a-place.png?v=125" width="174" height="378" loading="lazy" alt="View the Add a place screen with Home selected and a 125-meter radius."/></a>
-<figcaption><strong>Add a place</strong>I move the map under the cross, then use the slider to decide how far Home reaches.</figcaption>
+<a aria-haspopup="dialog" href="marked-home.png"><img src="marked-home.png" width="174" height="378" loading="lazy" alt="View the clock screen, which says You’re marked Home and shows You under Home on the dial."/></a>
+<figcaption><strong>My spot on the dial</strong>I can see where I’m marked and when the clock got it. I can change my place or pause sharing from here.</figcaption>
 </figure>
 <figure>
-<a class="with-cottage" aria-haspopup="dialog" href="your-places.png?v=2"><img src="your-places.png?v=2" width="174" height="378" loading="lazy" alt="View the Your places screen with sharing paused and Home marked on the map."/></a>
-<figcaption><strong>Your places</strong>I can see my saved places and check that Mom’s clock got the message when I hit pause.</figcaption>
+<a aria-haspopup="dialog" href="your-places.png?v=3"><img src="your-places.png?v=3" width="174" height="378" loading="lazy" alt="View the Your places screen with automatic updates on, a map, and Home and Work saved."/></a>
+<figcaption><strong>Your places</strong>I save places like Home and Work. With automatic updates on, my name moves when I arrive or leave.</figcaption>
 </figure>
 </section>
 <section id="faq">
@@ -141,7 +141,6 @@ for (const link of document.querySelectorAll('#app figure a')) {
   link.addEventListener('click', event => {
     if (!preview.showModal || event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
     event.preventDefault();
-    photo.parentElement.classList.toggle('with-cottage', link.classList.contains('with-cottage'));
     photo.src = link.href;
     photo.alt = link.querySelector('img').alt;
     preview.querySelector('strong').textContent = link.closest('figure').querySelector('strong').textContent;

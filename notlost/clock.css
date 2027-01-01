@@ -119,9 +119,6 @@ h1 span{display:inline}
 @media(max-width:380px){.link{font-size:.9rem}}
 @media(prefers-reduced-motion:reduce){.dial .connor{transition:none}}
 
-/* The original iPhone capture used the older cottage mark. */
-.with-cottage{position:relative}
-.with-cottage::after{content:"";position:absolute;left:5.7%;top:8.7%;width:10.45%;height:3.6%;background:var(--paper) url("cottage.svg?v=window") center/94% auto no-repeat;pointer-events:none}
 html:has(#preview[open]){overflow:hidden}
 #preview{--screen:min(88vw,calc((92vh - 58px)*.46),480px);border:0;padding:0;background:transparent;color:var(--paper);width:max(14rem,var(--screen));overflow:visible}
 @supports(height:1dvh){#preview{--screen:min(88vw,calc((92dvh - 58px)*.46),480px)}}
