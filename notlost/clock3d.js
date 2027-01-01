@@ -6,7 +6,7 @@ const slider = figure.querySelector('input');
 
 // Values from case/clock.scad: screen lean and height of the glass centre
 const S = .5, C = Math.sqrt(3) / 2, TABLE = 49.93 * C + 12.1 * S + 12;
-const PAINTS = [[.83, .78, .69], [.012, .012, .012], [.5, .5, .5]]; // plastic, screen and USB port, metal
+const PAINTS = [[.83, .81, .76], [.012, .012, .012], [.5, .5, .5]]; // plastic, screen and USB port, metal
 
 const VERTEX = `#version 300 es
 layout(location=0) in vec3 p; layout(location=1) in vec3 n;
@@ -33,7 +33,7 @@ void main(){
   sunlight /= 49.;
   if(kind==2){ // table: only its shadow is drawn
     float a = (1.-sunlight)*.34*smoothstep(260.,120.,length(world.xy));
-    color = vec4(vec3(.2,.13,.07)*a, a); return;
+    color = vec4(vec3(.07,.1,.09)*a, a); return;
   }
   vec3 base = paint; float shine = .05;
   if(kind==1){
@@ -45,7 +45,7 @@ void main(){
     shine = .06;
   }
   float d = max(dot(n,sun),0.)*sunlight;
-  vec3 c = base*(d*vec3(.68,.64,.57) + mix(vec3(.25,.22,.19), vec3(.44,.45,.46), n.z*.5+.5));
+  vec3 c = base*(d*vec3(.66,.65,.62) + mix(vec3(.23,.23,.22), vec3(.44,.45,.46), n.z*.5+.5));
   c += shine*sunlight*pow(max(dot(n,normalize(sun+look)),0.),40.);
   color = vec4(pow(c, vec3(1./2.2)), 1);
 }`;
