@@ -19,7 +19,7 @@
 <meta name="twitter:image" content="https://www.conradrandy.com/notlost/notlost-prototype.jpg">
 <meta name="twitter:image:alt" content="The working NotLost Clock on my mom’s kitchen counter.">
 <link rel="icon" href="cottage.svg?v=window">
-<link rel="stylesheet" href="clock.css?v=gallery">
+<link rel="stylesheet" href="clock.css?v=3d">
 </head>
 <body>
 <header><a class="logo" href="#"><img width="51" height="40" src="cottage.svg?v=window" alt=""/>NotLost</a>
@@ -37,8 +37,8 @@
 <small>Send the draft to join, or email conrad@conradrandy.com with the subject “The NotLost Clock waitlist.” I’ll only email you about the launch.</small>
 </div>
 </div>
-<figure><img src="concept.webp" alt="The NotLost Clock on its printed stand. The dial shows Aubrie under Home, Connor under Work and Maisy under Here."/>
-<figcaption>Concept rendering</figcaption>
+<figure><canvas role="img" aria-label="3D model of the NotLost Clock on its printed stand. The dial shows Aubrie under Home, Connor under Work and Maisy under School."></canvas>
+<figcaption><label for="turn">Turn the clock</label><input type="range" id="turn" min="0" max="360" value="0"/></figcaption>
 </figure>
 </section>
 <section id="story">
@@ -95,7 +95,7 @@
 <div>
 <details>
 <summary>Which clock is in your mom’s kitchen?</summary>
-<p>The photo under “Why I made it” shows the working prototype. The image at the top is a rendering of the round-screen design I’m working toward.</p>
+<p>The photo under “Why I made it” shows the working prototype. The 3D model at the top is the round-screen design I’m working toward, made from the same files I 3D print the case from.</p>
 </details>
 <details>
 <summary>What would I need at home?</summary>
@@ -133,6 +133,7 @@
 </form>
 <div class="screen"><img width="1206" height="2622" alt=""/></div>
 </dialog>
+<script type="module" src="clock3d.js"></script>
 <script>
 const preview = document.querySelector('#preview');
 const photo = preview.querySelector('img');
